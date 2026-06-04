@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+runs/
+model_*
+smoke_model_*.pt
+train/
+test/
